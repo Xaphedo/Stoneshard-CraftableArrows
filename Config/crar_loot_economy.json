@@ -1,0 +1,487 @@
+{
+  "world": {
+    "birdFeatherChance": 33,
+    "birdFeatherMin": 1,
+    "birdFeatherMax": 3,
+    "chickenCoopFeathersPerEggMin": 1,
+    "chickenCoopFeathersPerEggMax": 4
+  },
+  "schematicSellers": {
+    "guaranteedChance": 50,
+    "standardChance": 5,
+    "schematics": [
+      {
+        "recipeId": "crar_hideglue",
+        "item": "o_inv_recipe_crar_hideglue"
+      },
+      {
+        "recipeId": "crar_gluetipped_arrows",
+        "item": "o_inv_recipe_crar_gluetipped_arrows"
+      },
+      {
+        "recipeId": "crar_gluetipped_bolts",
+        "item": "o_inv_recipe_crar_gluetipped_bolts"
+      }
+    ],
+    "guaranteedNpcs": [
+      "o_npc_carpenter_osbrook",
+      "o_npc_carpenter_mannshire",
+      "o_npc_vogt_carpenter01gq",
+      "o_npc_quartermaster_brynn",
+      "o_npc_leif_caravan"
+    ],
+    "standardNpcs": [
+      "o_npc_brigandleader",
+      "o_npc_captain_denbrie",
+      "o_npc_sergeant_kh",
+      "o_npc_sergeant_so",
+      "o_npc_sergeant_cb",
+      "o_npc_rt_intendant",
+      "o_npc_alda_caravan",
+      "o_npc_darrel_caravan",
+      "o_npc_hunter",
+      "o_npc_hunter01_dw",
+      "o_npc_hunter02_dw",
+      "o_npc_ralph_brother03",
+      "o_npc_worker03_swbridge",
+      "o_npc_innkeeper_dw",
+      "o_npc_ragpicker"
+    ]
+  },
+  "merchants": [
+    {
+      "group": "Blacksmiths",
+      "npcs": [
+        "o_npc_smith_osbrook",
+        "o_npc_smith_mannshire",
+        "o_npc_smith_so",
+        "o_npc_vogt_smith01gq"
+      ],
+      "pickOneVariant": [
+        [
+          { "item": "o_inv_crar_arrowheads_leafshaped", "minByTier": [35, 45, 55, 70, 85], "maxByTier": [55, 70, 85, 105, 125] },
+          { "item": "o_inv_crar_arrowheads_broadhead", "minByTier": [5, 8, 12, 16, 22], "maxByTier": [10, 16, 22, 30, 40] },
+          { "item": "o_inv_crar_arrowheads_bodkin", "minByTier": [5, 8, 12, 16, 22], "maxByTier": [10, 16, 22, 30, 40] },
+          { "item": "o_inv_crar_arrowheads_hammer", "minByTier": [5, 8, 12, 16, 22], "maxByTier": [10, 16, 22, 30, 40] }
+        ],
+        [
+          { "item": "o_inv_crar_arrowheads_broadhead", "minByTier": [18, 25, 35, 45, 60], "maxByTier": [35, 48, 62, 78, 95] },
+          { "item": "o_inv_crar_arrowheads_bodkin", "minByTier": [5, 8, 12, 16, 22], "maxByTier": [10, 16, 22, 30, 40] },
+          { "item": "o_inv_crar_arrowheads_hammer", "minByTier": [5, 8, 12, 16, 22], "maxByTier": [10, 16, 22, 30, 40] },
+          { "item": "o_inv_crar_arrowheads_leafshaped", "minByTier": [10, 14, 20, 26, 34], "maxByTier": [18, 26, 36, 46, 58] }
+        ],
+        [
+          { "item": "o_inv_crar_arrowheads_bodkin", "minByTier": [18, 25, 35, 45, 60], "maxByTier": [35, 48, 62, 78, 95] },
+          { "item": "o_inv_crar_arrowheads_broadhead", "minByTier": [5, 8, 12, 16, 22], "maxByTier": [10, 16, 22, 30, 40] },
+          { "item": "o_inv_crar_arrowheads_hammer", "minByTier": [5, 8, 12, 16, 22], "maxByTier": [10, 16, 22, 30, 40] },
+          { "item": "o_inv_crar_arrowheads_leafshaped", "minByTier": [10, 14, 20, 26, 34], "maxByTier": [18, 26, 36, 46, 58] }
+        ],
+        [
+          { "item": "o_inv_crar_arrowheads_hammer", "minByTier": [18, 25, 35, 45, 60], "maxByTier": [35, 48, 62, 78, 95] },
+          { "item": "o_inv_crar_arrowheads_broadhead", "minByTier": [5, 8, 12, 16, 22], "maxByTier": [10, 16, 22, 30, 40] },
+          { "item": "o_inv_crar_arrowheads_bodkin", "minByTier": [5, 8, 12, 16, 22], "maxByTier": [10, 16, 22, 30, 40] },
+          { "item": "o_inv_crar_arrowheads_leafshaped", "minByTier": [10, 14, 20, 26, 34], "maxByTier": [18, 26, 36, 46, 58] }
+        ],
+        [
+          { "item": "o_inv_crar_arrowheads_leafshaped", "minByTier": [10, 14, 20, 26, 34], "maxByTier": [18, 26, 36, 46, 58] },
+          { "item": "o_inv_crar_arrowheads_broadhead", "minByTier": [5, 8, 12, 16, 22], "maxByTier": [10, 16, 22, 30, 40] },
+          { "item": "o_inv_crar_arrowheads_bodkin", "minByTier": [5, 8, 12, 16, 22], "maxByTier": [10, 16, 22, 30, 40] },
+          { "item": "o_inv_crar_arrowheads_hammer", "minByTier": [5, 8, 12, 16, 22], "maxByTier": [10, 16, 22, 30, 40] }
+        ]
+      ],
+      "stock": [
+        { "item": "o_inv_crar_arrowheads_rondel", "minByTier": [0, 0, 8, 16, 26], "maxByTier": [0, 0, 18, 32, 48], "chance": 100, "minTier": 3, "maxTier": 5 },
+        { "item": "o_inv_crar_arrowheads_sawtooth", "minByTier": [0, 0, 8, 16, 26], "maxByTier": [0, 0, 18, 32, 48], "chance": 100, "minTier": 3, "maxTier": 5 }
+      ]
+    },
+    {
+      "group": "Carpenters",
+      "npcs": [
+        "o_npc_carpenter_osbrook",
+        "o_npc_carpenter_mannshire",
+        "o_npc_vogt_carpenter01gq",
+        "o_npc_artisan_carpenter01gq",
+        "o_npc_artisan_carpenter02gq",
+        "o_npc_artisan_carpenter03gq",
+        "o_npc_artisan_carpenter04gq"
+      ],
+      "stock": [
+        { "item": "o_inv_crar_gluetipped_arrows", "min": 15, "max": 30 },
+        { "item": "o_inv_crar_gluetipped_bolts", "min": 15, "max": 30 },
+        { "item": "o_inv_crar_hideglue", "min": 10, "max": 30 },
+        { "item": "o_inv_crar_arrowheads_leafshaped", "min": 2, "max": 10 },
+        { "item": "o_inv_crar_arrowheads_broadhead", "min": 1, "max": 5 },
+        { "item": "o_inv_crar_arrowheads_bodkin", "min": 1, "max": 5 },
+        { "item": "o_inv_crar_arrowheads_hammer", "min": 1, "max": 5 },
+        { "item": "o_inv_crar_hammer_arrows", "min": 10, "max": 20, "chance": 65 },
+        { "item": "o_inv_crar_hammer_bolts", "min": 10, "max": 20, "chance": 65 },
+        { "item": "o_inv_crar_rondel_arrows", "minByTier": [0, 0, 8, 14, 20], "maxByTier": [0, 0, 14, 24, 34], "chance": 100, "minTier": 3, "maxTier": 5 },
+        { "item": "o_inv_crar_rondel_bolts", "minByTier": [0, 0, 8, 14, 20], "maxByTier": [0, 0, 14, 24, 34], "chance": 100, "minTier": 3, "maxTier": 5 },
+        { "item": "o_inv_crar_sawtooth_arrows", "minByTier": [0, 0, 8, 14, 20], "maxByTier": [0, 0, 14, 24, 34], "chance": 100, "minTier": 3, "maxTier": 5 },
+        { "item": "o_inv_crar_sawtooth_bolts", "minByTier": [0, 0, 8, 14, 20], "maxByTier": [0, 0, 14, 24, 34], "chance": 100, "minTier": 3, "maxTier": 5 }
+      ]
+    },
+    {
+      "group": "Apprentice Carpenters",
+      "npcs": [
+        "o_npc_apprentice_carpenter01gq",
+        "o_npc_apprentice_carpenter02gq"
+      ],
+      "pickOneVariant": [
+        [
+          { "item": "o_inv_crar_charredtip_arrows", "min": 15, "max": 25 },
+          { "item": "o_inv_crar_charredtip_bolts", "min": 15, "max": 25 },
+          { "item": "o_inv_crar_gluetipped_arrows", "min": 1, "max": 10 },
+          { "item": "o_inv_crar_gluetipped_bolts", "min": 1, "max": 10 }
+        ],
+        [
+          { "item": "o_inv_crar_hideglue", "min": 5, "max": 15 }
+        ],
+        [
+          { "item": "o_inv_crar_arrowheads_leafshaped", "min": 2, "max": 10 },
+          { "item": "o_inv_crar_arrowheads_broadhead", "min": 1, "max": 5 },
+          { "item": "o_inv_crar_arrowheads_bodkin", "min": 1, "max": 5 },
+          { "item": "o_inv_crar_arrowheads_hammer", "min": 1, "max": 5 }
+        ]
+      ]
+    },
+    {
+      "group": "Master Tailor (Grand Quarter)",
+      "npcs": [
+        "o_npc_vogt_tailor01gq"
+      ],
+      "stock": [
+        { "item": "o_inv_crar_hideglue", "min": 300, "max": 900 }
+      ]
+    },
+    {
+      "group": "Tailors",
+      "npcs": [
+        "o_npc_tailor_osbrook",
+        "o_npc_tailor_mannshire",
+        "o_npc_artisan_tailor01gq",
+        "o_npc_artisan_tailor02gq",
+        "o_npc_artisan_tailor03gq",
+        "o_npc_artisan_tailor04gq"
+      ],
+      "stock": [
+        { "item": "o_inv_crar_hideglue", "min": 20, "max": 220 }
+      ]
+    },
+    {
+      "group": "Apprentice Tailors & Smith's Son",
+      "npcs": [
+        "o_npc_smith_son_mannshire",
+        "o_npc_apprentice_tailor01gq"
+      ],
+      "stock": [
+        { "item": "o_inv_crar_hideglue", "min": 5, "max": 25 }
+      ]
+    },
+    {
+      "group": "Hunters & Trappers",
+      "npcs": [
+        "o_npc_trapperA",
+        "o_npc_hunter",
+        "o_npc_hunter01_dw",
+        "o_npc_hunter02_dw"
+      ],
+      "stock": [
+        { "item": "o_inv_crar_charredtip_arrows", "min": 3, "max": 12 },
+        { "item": "o_inv_crar_charredtip_bolts", "min": 3, "max": 12 },
+        { "item": "o_inv_crar_hideglue", "min": 15, "max": 55 }
+      ]
+    },
+    {
+      "group": "Apothecary / Drug Dealer",
+      "npcs": [
+        "o_npc_drugdealer"
+      ],
+      "stock": [
+        { "item": "o_inv_crar_hideglue", "min": 5, "max": 25, "chance": 50 }
+      ]
+    },
+    {
+      "group": "General Merchants & Fence",
+      "npcs": [
+        "o_npc_merchant_osbrook",
+        "o_npc_merchant_mannshire",
+        "o_npc_merchant_denbrie",
+        "o_npc_merchant_fair",
+        "o_npc_fence_brynn"
+      ],
+      "stock": [
+        {
+          "pickOne": [
+            "o_inv_crar_arrowheads_broadhead",
+            "o_inv_crar_arrowheads_bodkin",
+            "o_inv_crar_arrowheads_hammer"
+          ],
+          "min": 8,
+          "max": 15,
+          "chance": 30
+        },
+        {
+          "pickOne": [
+            "o_inv_crar_arrowheads_rondel",
+            "o_inv_crar_arrowheads_sawtooth"
+          ],
+          "minByTier": [0, 0, 5, 10, 15],
+          "maxByTier": [0, 0, 10, 18, 26],
+          "chance": 35,
+          "minTier": 3,
+          "maxTier": 5
+        }
+      ]
+    },
+    {
+      "group": "Quartermasters & Caravan Merchants",
+      "npcs": [
+        "o_npc_quartermaster_brynn",
+        "o_npc_brigandleader",
+        "o_npc_captain_denbrie",
+        "o_npc_leif_caravan"
+      ],
+      "stock": [
+        { "item": "o_inv_crar_arrowheads_leafshaped", "min": 8, "max": 18 },
+        { "item": "o_inv_crar_arrowheads_broadhead", "min": 4, "max": 10 },
+        { "item": "o_inv_crar_arrowheads_bodkin", "min": 4, "max": 10 },
+        { "item": "o_inv_crar_arrowheads_hammer", "min": 4, "max": 10 },
+        { "item": "o_inv_crar_hammer_arrows", "min": 10, "max": 20, "chance": 65 },
+        { "item": "o_inv_crar_hammer_bolts", "min": 10, "max": 20, "chance": 65 },
+        { "item": "o_inv_crar_arrowheads_rondel", "minByTier": [0, 0, 4, 8, 14], "maxByTier": [0, 0, 10, 18, 28], "chance": 100, "minTier": 3, "maxTier": 5 },
+        { "item": "o_inv_crar_arrowheads_sawtooth", "minByTier": [0, 0, 4, 8, 14], "maxByTier": [0, 0, 10, 18, 28], "chance": 100, "minTier": 3, "maxTier": 5 },
+        { "item": "o_inv_crar_rondel_arrows", "minByTier": [0, 0, 8, 14, 20], "maxByTier": [0, 0, 14, 24, 34], "chance": 30, "minTier": 3, "maxTier": 5 },
+        { "item": "o_inv_crar_rondel_bolts", "minByTier": [0, 0, 8, 14, 20], "maxByTier": [0, 0, 14, 24, 34], "chance": 30, "minTier": 3, "maxTier": 5 },
+        { "item": "o_inv_crar_sawtooth_arrows", "minByTier": [0, 0, 8, 14, 20], "maxByTier": [0, 0, 14, 24, 34], "chance": 30, "minTier": 3, "maxTier": 5 },
+        { "item": "o_inv_crar_sawtooth_bolts", "minByTier": [0, 0, 8, 14, 20], "maxByTier": [0, 0, 14, 24, 34], "chance": 30, "minTier": 3, "maxTier": 5 }
+      ]
+    },
+    {
+      "group": "Innkeepers (fallback)",
+      "matchNameContains": "innkeeper",
+      "pickOneVariant": [
+        [
+          { "item": "o_inv_crar_arrowheads_leafshaped", "min": 3, "max": 8 }
+        ],
+        [
+          { "item": "o_inv_crar_arrowheads_broadhead", "min": 1, "max": 4 }
+        ],
+        [
+          { "item": "o_inv_crar_arrowheads_bodkin", "min": 1, "max": 4 }
+        ],
+        [
+          { "item": "o_inv_crar_arrowheads_hammer", "min": 1, "max": 4 }
+        ]
+      ]
+    },
+    {
+      "group": "Guards (fallback)",
+      "matchAncestor": "o_npc_guard",
+      "stock": [
+        {
+          "pickOne": [
+            "o_inv_crar_arrowheads_leafshaped",
+            "o_inv_crar_arrowheads_broadhead",
+            "o_inv_crar_arrowheads_bodkin",
+            "o_inv_crar_arrowheads_hammer"
+          ],
+          "min": 2,
+          "max": 6,
+          "chance": 50
+        }
+      ]
+    },
+    {
+      "group": "Peasants (fallback)",
+      "matchAncestor": "o_npc_peasant",
+      "stock": [
+        { "item": "o_inv_crar_arrowheads_leafshaped", "min": 2, "max": 5, "chance": 15 }
+      ]
+    }
+  ],
+  "enemyDrops": [
+    {
+      "group": "Low-tier Bandit Archers",
+      "enemies": [
+        "o_bandit_poacher",
+        "o_bandit_outlaw"
+      ],
+      "drops": [
+        { "item": "o_loot_crar_arrowheads_leafshaped", "min": 1, "max": 5, "chance": 10 },
+        { "item": "o_loot_crar_charredtip_arrows", "min": 3, "max": 7, "chance": 10 }
+      ]
+    },
+    {
+      "group": "Low-tier Bandit Crossbowmen",
+      "enemies": [
+        "o_bandit_ambusher",
+        "o_bandit_chapel02"
+      ],
+      "drops": [
+        { "item": "o_loot_crar_arrowheads_leafshaped", "min": 1, "max": 5, "chance": 10 },
+        { "item": "o_loot_crar_charredtip_bolts", "min": 3, "max": 7, "chance": 10 }
+      ]
+    },
+    {
+      "group": "Advanced Archers",
+      "enemies": [
+        "o_bandit_marksman"
+      ],
+      "drops": [
+        {
+          "pickOne": [
+            "o_loot_crar_arrowheads_leafshaped",
+            "o_loot_crar_arrowheads_broadhead",
+            "o_loot_crar_arrowheads_bodkin",
+            "o_loot_crar_arrowheads_hammer"
+          ],
+          "min": 3,
+          "max": 9,
+          "chance": 12
+        },
+        {
+          "item": "o_loot_recipe_crar_gluetipped_arrows",
+          "min": 1,
+          "max": 1,
+          "chance": 2,
+          "dropOnceKey": "recipe_crar_gluetipped_arrows"
+        },
+        {
+          "item": "o_loot_recipe_crar_hideglue",
+          "min": 1,
+          "max": 1,
+          "chance": 2,
+          "dropOnceKey": "recipe_crar_hideglue"
+        }
+      ]
+    },
+    {
+      "group": "Advanced Crossbowmen",
+      "enemies": [
+        "o_bandit_arbalester",
+        "o_skeleton_crossbowman"
+      ],
+      "drops": [
+        {
+          "pickOne": [
+            "o_loot_crar_arrowheads_leafshaped",
+            "o_loot_crar_arrowheads_broadhead",
+            "o_loot_crar_arrowheads_bodkin",
+            "o_loot_crar_arrowheads_hammer"
+          ],
+          "min": 3,
+          "max": 9,
+          "chance": 12
+        },
+        {
+          "item": "o_loot_recipe_crar_gluetipped_bolts",
+          "min": 1,
+          "max": 1,
+          "chance": 2,
+          "dropOnceKey": "recipe_crar_gluetipped_bolts"
+        },
+        {
+          "item": "o_loot_recipe_crar_hideglue",
+          "min": 1,
+          "max": 1,
+          "chance": 2,
+          "dropOnceKey": "recipe_crar_hideglue"
+        }
+      ]
+    },
+    {
+      "group": "Huntmaster & High-Tier Ranged",
+      "enemies": [
+        "o_bandit_huntmaster",
+        "o_skeleton_ranger"
+      ],
+      "drops": [
+        {
+          "pickOne": [
+            "o_loot_crar_arrowheads_leafshaped",
+            "o_loot_crar_arrowheads_broadhead",
+            "o_loot_crar_arrowheads_bodkin",
+            "o_loot_crar_arrowheads_hammer",
+            "o_loot_crar_arrowheads_rondel",
+            "o_loot_crar_arrowheads_sawtooth"
+          ],
+          "min": 3,
+          "max": 9,
+          "chance": 12
+        },
+        {
+          "item": "o_loot_recipe_crar_gluetipped_arrows",
+          "min": 1,
+          "max": 1,
+          "chance": 2,
+          "dropOnceKey": "recipe_crar_gluetipped_arrows"
+        },
+        {
+          "item": "o_loot_recipe_crar_gluetipped_bolts",
+          "min": 1,
+          "max": 1,
+          "chance": 2,
+          "dropOnceKey": "recipe_crar_gluetipped_bolts"
+        },
+        {
+          "item": "o_loot_recipe_crar_hideglue",
+          "min": 1,
+          "max": 1,
+          "chance": 2,
+          "dropOnceKey": "recipe_crar_hideglue"
+        }
+      ]
+    }
+  ],
+  "containers": [
+    {
+      "group": "Bastion Chests & Generic Chests",
+      "matchPrefixes": ["bastionChest", "genericChest", "ruinedManor"],
+      "arrowheadChance": 8,
+      "arrowheadMinBase": 3,
+      "arrowheadMinPerTier": 2,
+      "arrowheadMaxBase": 8,
+      "arrowheadMaxPerTier": 5,
+      "charredChance": 6,
+      "charredMin": 3,
+      "charredMax": 8
+    },
+    {
+      "group": "Nightstands, Shelves & Village Containers",
+      "matchPrefixes": ["bastionNightstand", "bastionShelf", "villageGeneric"],
+      "arrowheadChance": 5,
+      "arrowheadMinBase": 1,
+      "arrowheadMinPerTier": 1,
+      "arrowheadMaxBase": 4,
+      "arrowheadMaxPerTier": 3,
+      "charredChance": 0,
+      "charredMin": 3,
+      "charredMax": 8
+    },
+    {
+      "group": "Crypt Tombs, Catacombs & Graves",
+      "matchPrefixes": ["cryptTomb", "catacombs", "grave", "deadBody"],
+      "arrowheadChance": 7,
+      "arrowheadMinBase": 2,
+      "arrowheadMinPerTier": 1,
+      "arrowheadMaxBase": 6,
+      "arrowheadMaxPerTier": 3,
+      "charredChance": 0,
+      "charredMin": 3,
+      "charredMax": 8
+    },
+    {
+      "group": "Weapon & Armor Racks/Chests",
+      "matchContains": ["weapon", "armor"],
+      "arrowheadChance": 10,
+      "arrowheadMinBase": 4,
+      "arrowheadMinPerTier": 1,
+      "arrowheadMaxBase": 10,
+      "arrowheadMaxPerTier": 4,
+      "charredChance": 15,
+      "charredMin": 3,
+      "charredMax": 8
+    }
+  ]
+}
