@@ -1,0 +1,13 @@
+event_inherited();
+scr_consum_atr("crar_feathers");
+charge = 1;
+draw_charges = false;
+drop_gui_sound = 1102;
+pickup_sound = 1127;
+stack = 1;
+i_index = 0;
+stack_limit = 500;
+can_stack = true;
+is_execute = false;
+base_price = 0;
+price = 0;

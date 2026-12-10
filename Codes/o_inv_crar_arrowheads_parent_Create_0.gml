@@ -1,0 +1,13 @@
+event_inherited();
+charge = 1;
+draw_charges = false;
+drop_gui_sound = 1154;
+pickup_sound = 1155;
+stack = 20;
+stack_limit = 100;
+can_stack = true;
+is_execute = false;
+crar_makes_glue_arrows = o_inv_arrows;
+crar_makes_glue_bolts = o_inv_leafshaped_bolts;
+crar_makes_fragile_arrows = o_inv_crar_fragile_leafshaped_arrows;
+crar_makes_fragile_bolts = o_inv_crar_fragile_leafshaped_bolts;

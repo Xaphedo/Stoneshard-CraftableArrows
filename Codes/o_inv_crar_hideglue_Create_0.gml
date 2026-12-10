@@ -1,0 +1,12 @@
+event_inherited();
+scr_consum_atr("crar_hideglue");
+charge = 1;
+draw_charges = false;
+drop_gui_sound = 1102;
+pickup_sound = 1127;
+stack = 50;
+stack_limit = 500;
+can_stack = true;
+is_execute = false;
+base_price = 2;
+price = base_price * stack;

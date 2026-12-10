@@ -1,0 +1,16 @@
+event_inherited();
+btnWidth = 220;
+btnHeight = 20;
+image_xscale = btnWidth;
+image_yscale = btnHeight;
+scr_guiSizeUpdate(id, btnWidth, btnHeight);
+drawSprite = false;
+drawText = false;
+var isShown = (variable_global_exists("crar_show_advanced") && global.crar_show_advanced);
+var lblKey = isShown ? "crar_set_hide_adv" : "crar_set_show_adv";
+var defLbl = isShown ? "Hide advanced options" : "Show advanced options";
+text = ds_map_find_value_ext(global.color_hovers_text, lblKey, defLbl);
+hoverID = -4;
+hoverPlacementsArray = [0, 1, 0, 0];
+simpleHoverColor = make_colour_rgb(149, 121, 106);
+simpleHoverText = ds_map_find_value_ext(global.color_hovers_text, "crar_set_toggle_adv_tip", "");

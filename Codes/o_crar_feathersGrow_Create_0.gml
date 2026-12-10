@@ -1,0 +1,11 @@
+event_inherited();
+inv_object = o_inv_crar_feathers;
+idName = "crar_feathers";
+name = ds_map_find_value_ext(global.consum_name, "crar_feathers", "Pile of Feathers");
+can_stack = false;
+stack = 1;
+bstack = 1;
+inv_index = 0;
+update_depth = false;
+depthshift = 10;
+ds_map_set(data, "Colour", make_colour_rgb(147, 141, 130));
