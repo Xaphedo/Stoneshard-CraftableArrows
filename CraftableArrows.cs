@@ -223,8 +223,8 @@ public class CraftableArrows : Mod
         var rows = new List<string>
         {
             "crar_hideglue;advanced;craftkit, workbench;hide;-;-;-;-;1;15;Trade;",
-            "crar_gluetipped_arrows;advanced;craftkit, workbench;campfire_kit;crar_feathers;crar_hideglue;-;-;10;20;Trade;",
-            "crar_gluetipped_bolts;advanced;craftkit, workbench;campfire_kit;crar_feathers;crar_hideglue;-;-;10;20;Trade;",
+            "crar_gluetipped_arrows;advanced;craftkit, workbench;campfire_kit;crar_hideglue*10;crar_feathers*10;-;-;10;20;Trade;",
+            "crar_gluetipped_bolts;advanced;craftkit, workbench;campfire_kit;crar_hideglue*10;crar_feathers*10;-;-;10;20;Trade;",
         };
 
         table.InsertRange(otherIdx, rows);
@@ -679,7 +679,9 @@ public class CraftableArrows : Mod
 
         AddPlainFunction("scr_crar_craft_hideglue_check.gml", "scr_crar_craft_hideglue_check");
         AddTemplatedFunction("scr_crar_craft_hideglue_exec.gml", "scr_crar_craft_hideglue_exec", config);
-        AddPlainFunction("scr_crar_craft_glueammo_check.gml", "scr_crar_craft_glueammo_check");
+        AddPlainFunction("scr_crar_strip_color_tags.gml", "scr_crar_strip_color_tags");
+        AddPlainFunction("scr_crar_draw_component_text.gml", "scr_crar_draw_component_text");
+        AddPlainFunction("scr_crar_recipe_check_stacks.gml", "scr_crar_recipe_check_stacks");
         AddPlainFunction("scr_crar_craft_glueammo_exec.gml", "scr_crar_craft_glueammo_exec");
 
         AddPlainFunction("scr_crar_add_trade_stack.gml", "scr_crar_add_trade_stack");
@@ -693,6 +695,7 @@ public class CraftableArrows : Mod
         Msl.AddFunction(lootConfig.ApplyWorldTemplate(ModFiles.GetCode("scr_crar_bird_spawn_feather.gml")), "scr_crar_bird_spawn_feather");
         Msl.AddFunction(lootConfig.ApplyWorldTemplate(ModFiles.GetCode("scr_crar_loot_chickencoop.gml")), "scr_crar_loot_chickencoop");
         Msl.AddFunction(lootConfig.ApplyWorldTemplate(ModFiles.GetCode("scr_crar_on_coop_egg_added.gml")), "scr_crar_on_coop_egg_added");
+        Msl.AddFunction(lootConfig.ApplyWorldTemplate(ModFiles.GetCode("scr_crar_on_wild_nest_harvested.gml")), "scr_crar_on_wild_nest_harvested");
 
         AddPlainFunction("scr_crar_add_checkbox.gml", "scr_crar_add_checkbox");
         AddPlainFunction("scr_crar_add_slider.gml", "scr_crar_add_slider");
@@ -921,13 +924,42 @@ public class CraftableArrows : Mod
                 else if (interract_event != -4)")
             .Save();
 
-        // 6. Workbench crafting recipes (o_craftingConsumsMenu_Other_13 & Other_14)
+        // 6. Workbench crafting recipes & generic stackable ingredient checks/tooltips
+        Msl.LoadGML(VanillaSymbols.ScriptCraftingRecipeGetComponentsData)
+            .MatchFrom("_componentKey = string_trim(_componentPartsArray[_j])")
+            .InsertBelow(@"            var crarStarPos = string_pos(""*"", _componentKey);
+            if (crarStarPos > 0)
+            {
+                _componentKey = string_trim(string_copy(_componentKey, 1, crarStarPos - 1));
+            }")
+            .Save();
+
+        Msl.LoadGML(VanillaSymbols.ObjectHoverRecipeOther20)
+            .MatchFrom("var _componentTextHeight = scr_stringGetHeightExt(_componentText, componentTextWidth, global.f_dmg, textScale)")
+            .ReplaceBy("    var _componentTextHeight = scr_stringGetHeightExt(scr_crar_strip_color_tags(_componentText), componentTextWidth, global.f_dmg, textScale)")
+            .Save();
+
+        Msl.LoadGML(VanillaSymbols.ObjectHoverRecipeOther21)
+            .MatchFrom("scr_drawTextExt((contentX + componentIconWidth), (contentY + _offsetY), _componentText, c_white, componentTextWidth, fa_left, fa_top, global.f_dmg, textScale)")
+            .ReplaceBy("            scr_crar_draw_component_text((contentX + componentIconWidth), (contentY + _offsetY), _componentText, c_white, componentTextWidth, textScale)")
+            .Save();
+
+        Msl.LoadGML(VanillaSymbols.ObjectCraftingMenuRecipeButtonOther10)
+            .MatchFrom("scr_crafting_recipe_components_check(id)")
+            .ReplaceBy("        scr_crar_recipe_check_stacks(id, false)")
+            .Save();
+
+        Msl.LoadGML(VanillaSymbols.ObjectCraftingFoodMenuOther13)
+            .MatchFrom("other.canCraft = scr_crafting_recipe_components_check(id, true)")
+            .ReplaceBy("                other.canCraft = scr_crar_recipe_check_stacks(id, true)")
+            .Save();
+
         Msl.LoadGML(VanillaSymbols.ObjectCraftingConsumsMenuOther13)
-            .MatchFrom("else\n    canCraft = scr_crafting_recipe_components_check(activeRecipeButton, true)")
-            .InsertAbove(@"else if (idName == ""crar_hideglue"")
-    canCraft = scr_crar_craft_hideglue_check(activeRecipeButton)
-else if (idName == ""crar_gluetipped_arrows"" || idName == ""crar_gluetipped_bolts"")
-    canCraft = scr_crar_craft_glueammo_check(activeRecipeButton)")
+            .MatchFrom("    canCraft = scr_craft_trinket()")
+            .InsertBelow(@"else if (idName == ""crar_hideglue"")
+    canCraft = scr_crar_craft_hideglue_check(activeRecipeButton)")
+            .MatchFrom("    canCraft = scr_crafting_recipe_components_check(activeRecipeButton, true)")
+            .ReplaceBy("    canCraft = scr_crar_recipe_check_stacks(activeRecipeButton, true)")
             .Save();
 
         Msl.LoadGML(VanillaSymbols.ObjectCraftingConsumsMenuOther14)
@@ -1028,6 +1060,11 @@ else if (idName == ""crar_gluetipped_arrows"" || idName == ""crar_gluetipped_bol
             .InsertAbove("        else if (_container_content_type == o_inv_egg && argument1.object_index == o_inv_crar_feathers)\n            return true;")
             .MatchFrom("else if (argument0 == o_inv_plants && argument1.object_index == o_inv_fleawort)")
             .InsertAbove("    else if (argument0 == o_inv_egg && argument1.object_index == o_inv_crar_feathers)\n        return true;")
+            .Save();
+
+        Msl.LoadGML(VanillaSymbols.ObjectInteractiveHarvestOther10)
+            .MatchFrom("instance_destroy(highsign)")
+            .InsertAbove("    scr_crar_on_wild_nest_harvested(object_index, _berryCountMax);")
             .Save();
 
         Msl.LoadGML(VanillaSymbols.ScriptLootChickencoop)

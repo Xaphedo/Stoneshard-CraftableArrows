@@ -136,6 +136,7 @@ internal static class VanillaSymbols
     public const string ScriptDsInit = "gml_GlobalScript_scr_ds_init";
     public const string ScriptAtrCalcCombat = "gml_GlobalScript_scr_atr_calc_combat";
     public const string ScriptCreateContextMenu = "gml_GlobalScript_scr_create_context_menu";
+    public const string ScriptCraftingRecipeGetComponentsData = "gml_GlobalScript_scr_crafting_recipe_get_components_data";
     public const string ScriptNpcSetGlobalInfo = "gml_GlobalScript_scr_npc_set_global_info";
     public const string ScriptUnitDeathMorale = "gml_GlobalScript_scr_unit_death_morale";
     public const string ScriptLootChickencoop = "gml_GlobalScript_scr_loot_chickencoop";
@@ -157,6 +158,10 @@ internal static class VanillaSymbols
     public const string ObjectArrowOther11 = "gml_Object_o_arrow_Other_11";
     public const string ObjectCraftingConsumsMenuOther13 = "gml_Object_o_craftingConsumsMenu_Other_13";
     public const string ObjectCraftingConsumsMenuOther14 = "gml_Object_o_craftingConsumsMenu_Other_14";
+    public const string ObjectCraftingMenuRecipeButtonOther10 = "gml_Object_o_craftingMenuRecipeButton_Other_10";
+    public const string ObjectCraftingFoodMenuOther13 = "gml_Object_o_craftingFoodMenu_Other_13";
+    public const string ObjectHoverRecipeOther20 = "gml_Object_o_hoverRecipe_Other_20";
+    public const string ObjectHoverRecipeOther21 = "gml_Object_o_hoverRecipe_Other_21";
     public const string ObjectContainerOther13 = "gml_Object_c_container_Other_13";
     public const string ObjectContainerDestroy0 = "gml_Object_c_container_Destroy_0";
     public const string ObjectSettingsTabOther10 = "gml_Object_o_settings_tab_Other_10";
@@ -164,4 +169,5 @@ internal static class VanillaSymbols
     public const string ObjectBirdParentCreate0 = "gml_Object_o_bird_parent_Create_0";
     public const string ObjectVillageChickenCreate0 = "gml_Object_o_villagechicken_Create_0";
     public const string ObjectVillageChicken2Create0 = "gml_Object_o_villagechicken2_Create_0";
+    public const string ObjectInteractiveHarvestOther10 = "gml_Object_o_interactive_harvest_Other_10";
 }
