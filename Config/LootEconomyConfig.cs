@@ -15,6 +15,9 @@ internal sealed class LootEconomyConfig
     public int BirdFeatherMax { get; set; } = 1;
     public int ChickenCoopFeathersPerEggMin { get; set; } = 1;
     public int ChickenCoopFeathersPerEggMax { get; set; } = 2;
+    public int WildNestFeatherChancePerEgg { get; set; } = 50;
+    public int WildNestFeathersPerEggMin { get; set; } = 1;
+    public int WildNestFeathersPerEggMax { get; set; } = 4;
 
     public int SchematicGuaranteedChance { get; set; } = 100;
     public int SchematicStandardChance { get; set; } = 35;
@@ -62,6 +65,9 @@ internal sealed class LootEconomyConfig
             cfg.BirdFeatherMax = Math.Max(cfg.BirdFeatherMin, ReadInt(worldMap, "birdFeatherMax", 1));
             cfg.ChickenCoopFeathersPerEggMin = Math.Max(0, ReadInt(worldMap, "chickenCoopFeathersPerEggMin", 1));
             cfg.ChickenCoopFeathersPerEggMax = Math.Max(cfg.ChickenCoopFeathersPerEggMin, ReadInt(worldMap, "chickenCoopFeathersPerEggMax", 2));
+            cfg.WildNestFeatherChancePerEgg = ClampInt(ReadInt(worldMap, "wildNestFeatherChancePerEgg", 50), 0, 100);
+            cfg.WildNestFeathersPerEggMin = Math.Max(0, ReadInt(worldMap, "wildNestFeathersPerEggMin", 1));
+            cfg.WildNestFeathersPerEggMax = Math.Max(cfg.WildNestFeathersPerEggMin, ReadInt(worldMap, "wildNestFeathersPerEggMax", 4));
         }
 
         if (root.TryGetValue("schematicSellers", out object? schemObj) && schemObj is Dictionary<string, object?> schemMap)
@@ -271,7 +277,10 @@ internal sealed class LootEconomyConfig
             .Replace("__CRAR_BIRD_FEATHER_MIN__", BirdFeatherMin.ToString(CultureInfo.InvariantCulture))
             .Replace("__CRAR_BIRD_FEATHER_MAX__", BirdFeatherMax.ToString(CultureInfo.InvariantCulture))
             .Replace("__CRAR_COOP_FEATHER_MIN__", ChickenCoopFeathersPerEggMin.ToString(CultureInfo.InvariantCulture))
-            .Replace("__CRAR_COOP_FEATHER_MAX__", ChickenCoopFeathersPerEggMax.ToString(CultureInfo.InvariantCulture));
+            .Replace("__CRAR_COOP_FEATHER_MAX__", ChickenCoopFeathersPerEggMax.ToString(CultureInfo.InvariantCulture))
+            .Replace("__CRAR_NEST_FEATHER_CHANCE__", WildNestFeatherChancePerEgg.ToString(CultureInfo.InvariantCulture))
+            .Replace("__CRAR_NEST_FEATHER_MIN__", WildNestFeathersPerEggMin.ToString(CultureInfo.InvariantCulture))
+            .Replace("__CRAR_NEST_FEATHER_MAX__", WildNestFeathersPerEggMax.ToString(CultureInfo.InvariantCulture));
     }
 
     public string BuildTraderStockGml()

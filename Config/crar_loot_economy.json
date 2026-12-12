@@ -4,7 +4,10 @@
     "birdFeatherMin": 1,
     "birdFeatherMax": 3,
     "chickenCoopFeathersPerEggMin": 1,
-    "chickenCoopFeathersPerEggMax": 4
+    "chickenCoopFeathersPerEggMax": 4,
+    "wildNestFeatherChancePerEgg": 50,
+    "wildNestFeathersPerEggMin": 1,
+    "wildNestFeathersPerEggMax": 4
   },
   "schematicSellers": {
     "guaranteedChance": 50,
