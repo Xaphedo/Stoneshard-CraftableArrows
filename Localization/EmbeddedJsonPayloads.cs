@@ -43,7 +43,10 @@ internal static class EmbeddedJsonPayloads
     ""birdFeatherMin"": 1,
     ""birdFeatherMax"": 3,
     ""chickenCoopFeathersPerEggMin"": 1,
-    ""chickenCoopFeathersPerEggMax"": 4
+    ""chickenCoopFeathersPerEggMax"": 4,
+    ""wildNestFeatherChancePerEgg"": 50,
+    ""wildNestFeathersPerEggMin"": 1,
+    ""wildNestFeathersPerEggMax"": 4
   },
   ""schematicSellers"": {
     ""guaranteedChance"": 50,
@@ -129,8 +132,8 @@ internal static class EmbeddedJsonPayloads
         ]
       ],
       ""stock"": [
-        { ""item"": ""o_inv_crar_arrowheads_rondel"", ""minByTier"": [0, 0, 8, 16, 26], ""maxByTier"": [0, 0, 18, 32, 48], ""chance"": 75, ""minTier"": 3, ""maxTier"": 5 },
-        { ""item"": ""o_inv_crar_arrowheads_sawtooth"", ""minByTier"": [0, 0, 8, 16, 26], ""maxByTier"": [0, 0, 18, 32, 48], ""chance"": 75, ""minTier"": 3, ""maxTier"": 5 }
+        { ""item"": ""o_inv_crar_arrowheads_rondel"", ""minByTier"": [0, 0, 8, 16, 26], ""maxByTier"": [0, 0, 18, 32, 48], ""chance"": 100, ""minTier"": 3, ""maxTier"": 5 },
+        { ""item"": ""o_inv_crar_arrowheads_sawtooth"", ""minByTier"": [0, 0, 8, 16, 26], ""maxByTier"": [0, 0, 18, 32, 48], ""chance"": 100, ""minTier"": 3, ""maxTier"": 5 }
       ]
     },
     {
@@ -154,10 +157,10 @@ internal static class EmbeddedJsonPayloads
         { ""item"": ""o_inv_crar_arrowheads_hammer"", ""min"": 1, ""max"": 5 },
         { ""item"": ""o_inv_crar_hammer_arrows"", ""min"": 10, ""max"": 20, ""chance"": 65 },
         { ""item"": ""o_inv_crar_hammer_bolts"", ""min"": 10, ""max"": 20, ""chance"": 65 },
-        { ""item"": ""o_inv_crar_rondel_arrows"", ""minByTier"": [0, 0, 8, 14, 20], ""maxByTier"": [0, 0, 14, 24, 34], ""chance"": 70, ""minTier"": 3, ""maxTier"": 5 },
-        { ""item"": ""o_inv_crar_rondel_bolts"", ""minByTier"": [0, 0, 8, 14, 20], ""maxByTier"": [0, 0, 14, 24, 34], ""chance"": 70, ""minTier"": 3, ""maxTier"": 5 },
-        { ""item"": ""o_inv_crar_sawtooth_arrows"", ""minByTier"": [0, 0, 8, 14, 20], ""maxByTier"": [0, 0, 14, 24, 34], ""chance"": 70, ""minTier"": 3, ""maxTier"": 5 },
-        { ""item"": ""o_inv_crar_sawtooth_bolts"", ""minByTier"": [0, 0, 8, 14, 20], ""maxByTier"": [0, 0, 14, 24, 34], ""chance"": 70, ""minTier"": 3, ""maxTier"": 5 }
+        { ""item"": ""o_inv_crar_rondel_arrows"", ""minByTier"": [0, 0, 8, 14, 20], ""maxByTier"": [0, 0, 14, 24, 34], ""chance"": 100, ""minTier"": 3, ""maxTier"": 5 },
+        { ""item"": ""o_inv_crar_rondel_bolts"", ""minByTier"": [0, 0, 8, 14, 20], ""maxByTier"": [0, 0, 14, 24, 34], ""chance"": 100, ""minTier"": 3, ""maxTier"": 5 },
+        { ""item"": ""o_inv_crar_sawtooth_arrows"", ""minByTier"": [0, 0, 8, 14, 20], ""maxByTier"": [0, 0, 14, 24, 34], ""chance"": 100, ""minTier"": 3, ""maxTier"": 5 },
+        { ""item"": ""o_inv_crar_sawtooth_bolts"", ""minByTier"": [0, 0, 8, 14, 20], ""maxByTier"": [0, 0, 14, 24, 34], ""chance"": 100, ""minTier"": 3, ""maxTier"": 5 }
       ]
     },
     {
@@ -288,12 +291,12 @@ internal static class EmbeddedJsonPayloads
         { ""item"": ""o_inv_crar_arrowheads_hammer"", ""min"": 4, ""max"": 10 },
         { ""item"": ""o_inv_crar_hammer_arrows"", ""min"": 10, ""max"": 20, ""chance"": 65 },
         { ""item"": ""o_inv_crar_hammer_bolts"", ""min"": 10, ""max"": 20, ""chance"": 65 },
-        { ""item"": ""o_inv_crar_arrowheads_rondel"", ""minByTier"": [0, 0, 4, 8, 14], ""maxByTier"": [0, 0, 10, 18, 28], ""chance"": 70, ""minTier"": 3, ""maxTier"": 5 },
-        { ""item"": ""o_inv_crar_arrowheads_sawtooth"", ""minByTier"": [0, 0, 4, 8, 14], ""maxByTier"": [0, 0, 10, 18, 28], ""chance"": 70, ""minTier"": 3, ""maxTier"": 5 },
-        { ""item"": ""o_inv_crar_rondel_arrows"", ""minByTier"": [0, 0, 8, 14, 20], ""maxByTier"": [0, 0, 14, 24, 34], ""chance"": 70, ""minTier"": 3, ""maxTier"": 5 },
-        { ""item"": ""o_inv_crar_rondel_bolts"", ""minByTier"": [0, 0, 8, 14, 20], ""maxByTier"": [0, 0, 14, 24, 34], ""chance"": 70, ""minTier"": 3, ""maxTier"": 5 },
-        { ""item"": ""o_inv_crar_sawtooth_arrows"", ""minByTier"": [0, 0, 8, 14, 20], ""maxByTier"": [0, 0, 14, 24, 34], ""chance"": 70, ""minTier"": 3, ""maxTier"": 5 },
-        { ""item"": ""o_inv_crar_sawtooth_bolts"", ""minByTier"": [0, 0, 8, 14, 20], ""maxByTier"": [0, 0, 14, 24, 34], ""chance"": 70, ""minTier"": 3, ""maxTier"": 5 }
+        { ""item"": ""o_inv_crar_arrowheads_rondel"", ""minByTier"": [0, 0, 4, 8, 14], ""maxByTier"": [0, 0, 10, 18, 28], ""chance"": 100, ""minTier"": 3, ""maxTier"": 5 },
+        { ""item"": ""o_inv_crar_arrowheads_sawtooth"", ""minByTier"": [0, 0, 4, 8, 14], ""maxByTier"": [0, 0, 10, 18, 28], ""chance"": 100, ""minTier"": 3, ""maxTier"": 5 },
+        { ""item"": ""o_inv_crar_rondel_arrows"", ""minByTier"": [0, 0, 8, 14, 20], ""maxByTier"": [0, 0, 14, 24, 34], ""chance"": 30, ""minTier"": 3, ""maxTier"": 5 },
+        { ""item"": ""o_inv_crar_rondel_bolts"", ""minByTier"": [0, 0, 8, 14, 20], ""maxByTier"": [0, 0, 14, 24, 34], ""chance"": 30, ""minTier"": 3, ""maxTier"": 5 },
+        { ""item"": ""o_inv_crar_sawtooth_arrows"", ""minByTier"": [0, 0, 8, 14, 20], ""maxByTier"": [0, 0, 14, 24, 34], ""chance"": 30, ""minTier"": 3, ""maxTier"": 5 },
+        { ""item"": ""o_inv_crar_sawtooth_bolts"", ""minByTier"": [0, 0, 8, 14, 20], ""maxByTier"": [0, 0, 14, 24, 34], ""chance"": 30, ""minTier"": 3, ""maxTier"": 5 }
       ]
     },
     {
